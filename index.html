@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>محمد ❤️ يقين</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:Tahoma,Arial,sans-serif;
+    color:white;
+    background:
+    radial-gradient(circle at top,#8b0000,#300000 45%,#050000 100%);
+    overflow-x:hidden;
+}
+
+/* القلوب */
+.heart{
+    position:fixed;
+    color:#ff1b1b;
+    font-size:25px;
+    animation:float 8s linear infinite;
+    opacity:.6;
+    z-index:0;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(110vh) rotate(0deg);
+    }
+    to{
+        transform:translateY(-120vh) rotate(360deg);
+    }
+}
+
+/* الصفحة */
+.container{
+    width:92%;
+    max-width:750px;
+    margin:40px auto;
+    position:relative;
+    z-index:2;
+}
+
+/* العنوان */
+.header{
+    text-align:center;
+    padding:35px 20px;
+    margin-bottom:25px;
+
+    background:rgba(0,0,0,.45);
+    border:1px solid #ff2020;
+    border-radius:30px;
+
+    box-shadow:
+    0 0 30px rgba(255,0,0,.5),
+    inset 0 0 30px rgba(255,0,0,.1);
+}
+
+.header .heart{
+    position:static;
+    animation:beat 1.2s infinite;
+    font-size:75px;
+}
+
+@keyframes beat{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+}
+
+.header h1{
+    font-size:55px;
+    color:#ff2525;
+    text-shadow:
+    0 0 10px red,
+    0 0 30px red;
+}
+
+.header p{
+    margin-top:15px;
+    font-size:18px;
+    color:#ffd0d0;
+}
+
+/* السؤال */
+.question{
+    display:none;
+    background:rgba(10,0,0,.65);
+    border:1px solid #b30000;
+    border-radius:25px;
+    padding:30px;
+    margin-bottom:20px;
+
+    box-shadow:0 0 25px rgba(255,0,0,.3);
+    animation:appear .6s ease;
+}
+
+.question.active{
+    display:block;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.question h2{
+    color:#ff3333;
+    margin-bottom:20px;
+    font-size:25px;
+}
+
+.question p{
+    color:#ffe4e4;
+    font-size:18px;
+    line-height:2;
+}
+
+.answer{
+    margin-top:20px;
+    padding:18px;
+
+    background:rgba(130,0,0,.25);
+    border-right:4px solid #ff2222;
+    border-radius:15px;
+
+    color:#fff;
+    line-height:2;
+}
+
+/* الأزرار */
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+    margin-top:25px;
+}
+
+button{
+    flex:1;
+    padding:15px;
+
+    border:1px solid #ff3030;
+    border-radius:30px;
+
+    background:#720000;
+    color:white;
+
+    font-size:17px;
+    cursor:pointer;
+
+    transition:.3s;
+    box-shadow:0 0 15px rgba(255,0,0,.4);
+}
+
+button:hover{
+    background:#c00000;
+    transform:scale(1.04);
+}
+
+/* النهاية */
+.final{
+    display:none;
+    text-align:center;
+    padding:40px 25px;
+
+    background:rgba(0,0,0,.55);
+    border:1px solid red;
+    border-radius:30px;
+
+    box-shadow:0 0 35px red;
+}
+
+.final h2{
+    color:#ff3030;
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+.final p{
+    font-size:20px;
+    line-height:2;
+    color:#ffe0e0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- قلوب -->
+<div class="heart" style="left:5%;animation-delay:0s">❤️</div>
+<div class="heart" style="left:15%;animation-delay:2s">♡</div>
+<div class="heart" style="left:25%;animation-delay:4s">❤️</div>
+<div class="heart" style="left:35%;animation-delay:1s">♥</div>
+<div class="heart" style="left:50%;animation-delay:3s">❤️</div>
+<div class="heart" style="left:65%;animation-delay:5s">♡</div>
+<div class="heart" style="left:75%;animation-delay:2s">❤️</div>
+<div class="heart" style="left:90%;animation-delay:4s">♥</div>
+
+<div class="container">
+
+<div class="header">
+
+    <div class="heart">❤️</div>
+
+    <h1>محمد × يقين</h1>
+
+    <p>
+        عندي كم سؤال إلچ...
+        <br>
+        جاوبي من قلبچ ❤️
+    </p>
+
+</div>
+
+<!-- السؤال 1 -->
+<div class="question active">
+
+<h2>السؤال الأول ❤️</h2>
+
+<p>
+شنو أول شيء خلاچ تحسين إن محمد شخص مختلف عن باقي الناس؟
+</p>
+
+<div class="answer">
+يمكن مو موقف واحد بالضبط...
+بس الطريقة اللي محمد يهتم بيها،
+والأشياء الصغيرة اللي ينتبه إلها،
+والشعور اللي يخليني أحس إني مو مجرد شخص عادي بحياته.
+أحياناً الإنسان ما يحتاج كلام كثير حتى يعرف مكانته،
+يكفيه يشوف الاهتمام بالأفعال.
+</div>
+
+<div class="buttons">
+<button onclick="nextQuestion()">السؤال التالي ❤️</button>
+</div>
+
+</div>
+
+<!-- السؤال 2 -->
+<div class="question">
+
+<h2>السؤال الثاني 💗</h2>
+
+<p>
+إذا صار يوم من الأيام بينكم زعل،
+هل تتوقعين إن محمد يكون الشخص اللي تحبين ترجعين تحچين وياه؟
+وليش؟
+</p>
+
+<div class="answer">
+إي، لأن الزعل مهما كان قوي ما يلغي الأشياء الحلوة.
+إذا الشخص فعلاً مهم عندنا،
+نحاول نفهمه بدل ما نخسره.
+وأحياناً الاعتذار وكلمة بسيطة من الشخص الصح
+تقدر تنهي زعل طويل.
+</div>
+
+<div class="buttons">
+<button onclick="prevQuestion()">السابق</button>
+<button onclick="nextQuestion()">التالي ❤️</button>
+</div>
+
+</div>
+
+<!-- السؤال 3 -->
+<div class="question">
+
+<h2>السؤال الثالث 🌹</h2>
+
+<p>
+شنو أكثر شيء تتمنين محمد يبقى يسويه حتى لو مرت سنوات طويلة؟
+</p>
+
+<div class="answer">
+أتمنى يبقى بنفس اهتمامه،
+وبنفس طريقته الحلوة بالكلام،
+وما نخلي الوقت أو الظروف تغير الشيء الجميل بينا.
+لأن أجمل العلاقات مو اللي تبدأ بقوة فقط،
+إنما اللي تعرف تحافظ على نفسها مع مرور الوقت.
+</div>
+
+<div class="buttons">
+<button onclick="prevQuestion()">السابق</button>
+<button onclick="nextQuestion()">التالي ❤️</button>
+</div>
+
+</div>
+
+<!-- السؤال 4 -->
+<div class="question">
+
+<h2>السؤال الرابع 🥹</h2>
+
+<p>
+لو عندچ فرصة توجهين رسالة لمحمد وما تكدرين تحچينها بشكل مباشر،
+شنو راح تكولين؟
+</p>
+
+<div class="answer">
+راح أكله:
+شكراً لأنك دخلت حياتي،
+وشكراً على كل لحظة حلوة،
+وعلى كل مرة حاولت تخليني أبتسم.
+يمكن ما أگدر دائماً أوصف شعوري بالكلام،
+بس وجودك عندي يعني أكثر مما تتصور.
+</div>
+
+<div class="buttons">
+<button onclick="prevQuestion()">السابق</button>
+<button onclick="nextQuestion()">التالي ❤️</button>
+</div>
+
+</div>
+
+<!-- السؤال 5 -->
+<div class="question">
+
+<h2>السؤال الخامس ❤️‍🔥</h2>
+
+<p>
+هل تعتقدين أن بعض الأشخاص يدخلون حياتنا بالصدفة،
+أو أن هناك أشخاصاً نشعر أنهم كانوا مكتوبين لنا من البداية؟
+</p>
+
+<div class="answer">
+يمكن البداية تكون صدفة،
+لكن استمرار الشخص بحياتنا مو صدفة دائماً.
+بعض الأشخاص يتركون أثر كبير لدرجة
+نبدأ نحس أن وجودهم كان لازم يصير.
+ومحمد بالنسبة إلي مو مجرد شخص مرّ بحياتي...
+هو شخص أتمنى يبقى جزء منها.
+</div>
+
+<div class="buttons">
+<button onclick="prevQuestion()">السابق</button>
+<button onclick="nextQuestion()">آخر سؤال ❤️</button>
+</div>
+
+</div>
+
+<!-- السؤال الأخير -->
+<div class="question">
+
+<h2>السؤال الأخير 💍</h2>
+
+<p>
+إذا كان محمد واقف أمامچ الآن،
+وعنده دقيقة واحدة فقط حتى يسمع كل اللي بقلبچ...
+شنو راح تكولين له؟
+</p>
+
+<div class="answer">
+راح أكله:
+محمد، يمكن مرات ما أعرف أعبر عن كل شيء بداخلي،
+وممكن الكلمات تخونني،
+بس أريدك تعرف إن مكانتك عندي كبيرة جداً.
+ما أريد علاقة مثالية بدون مشاكل،
+أريد شخص نختلف ونرجع نفهم بعض،
+نزعل ونرجع نضحك،
+ونبقى موجودين لبعض مهما تغيرت الأيام.
+وإذا سألتني شنو أتمنى؟
+أتمنى تبقى أنت...
+بنفسك، بقلبك، وبكل التفاصيل اللي خلتني أحب وجودك بحياتي.
+❤️
+</div>
+
+<div class="buttons">
+<button onclick="prevQuestion()">السابق</button>
+<button onclick="finish()">انتهت الأسئلة ❤️</button>
+</div>
+
+</div>
+
+<!-- النهاية -->
+<div class="final" id="final">
+
+<h2>محمد ❤️ يقين</h2>
+
+<p>
+انتهت الأسئلة...
+بس مو لازم تنتهي الحكاية.
+<br><br>
+بعض الأشخاص يكونون مجرد سؤال،
+وبعضهم يكونون أجمل جواب.
+<br><br>
+<strong>
+ويقين بالنسبة لمحمد...
+يمكن تكون أجمل جواب ❤️‍🔥
+</strong>
+</p>
+
+<div style="font-size:55px;margin-top:25px;">
+❤️ ❤️ ❤️
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+let current = 0;
+
+const questions =
+document.querySelectorAll(".question");
+
+function showQuestion(index){
+
+    questions.forEach(q=>{
+        q.classList.remove("active");
+    });
+
+    questions[index].classList.add("active");
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+}
+
+function nextQuestion(){
+
+    if(current < questions.length - 1){
+        current++;
+        showQuestion(current);
+    }
+
+}
+
+function prevQuestion(){
+
+    if(current > 0){
+        current--;
+        showQuestion(current);
+    }
+
+}
+
+function finish(){
+
+    questions.forEach(q=>{
+        q.style.display="none";
+    });
+
+    document.getElementById("final").style.display="block";
+
+    for(let i=0;i<40;i++){
+
+        let heart=document.createElement("div");
+
+        heart.innerHTML=
+        ["❤️","💗","💖","♥","♡"]
+        [Math.floor(Math.random()*5)];
+
+        heart.style.position="fixed";
+        heart.style.left=Math.random()*100+"vw";
+        heart.style.top="100vh";
+        heart.style.fontSize=
+        (20+Math.random()*35)+"px";
+
+        heart.style.zIndex="100";
+
+        document.body.appendChild(heart);
+
+        let duration=2+Math.random()*4;
+
+        heart.animate(
+            [
+                {
+                    transform:"translateY(0) scale(.5)",
+                    opacity:1
+                },
+                {
+                    transform:
+                    "translateY(-120vh) rotate(720deg) scale(1.5)",
+                    opacity:0
+                }
+            ],
+            {
+                duration:duration*1000,
+                easing:"ease-out"
+            }
+        );
+
+        setTimeout(()=>{
+            heart.remove();
+        },duration*1000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
